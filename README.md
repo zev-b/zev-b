@@ -52,7 +52,7 @@
 ```
 - 🔭  I’m currently working on adding features to Once Upon an Easel.
 - 🌱  I’m currently studying data structures and algorithms.
-- ⚡  Fun fact: I enjoy creating art, writing music, and staying active.
+- ⚡  Fun fact: I enjoy creating art, writing music, and keeping active.
 ```
 
 <hr />
