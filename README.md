@@ -53,8 +53,9 @@
 ```
 - ⚙️  I’m currently learning & working on projects.
 - 🚀  Full-stack project, full-stack committment.
-- ⚡  Fun fact: I enjoy creating art, writing music, and keeping active.
 ```
+
+<!-- - ⚡  Fun fact: I enjoy creating art, writing music, and keeping active. -->
 
 <hr />
 <div class="views" align="center" >
