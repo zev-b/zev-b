@@ -51,7 +51,8 @@
 </span> -->
 
 ```
-- 🌱  I’m currently studying data structures and algorithms.
+- ⚙️  I’m currently learning & working on projects.
+- 🚀  Full-stack project, full-stack committment.
 - ⚡  Fun fact: I enjoy creating art, writing music, and keeping active.
 ```
 
