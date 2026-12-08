@@ -51,8 +51,8 @@
 </span> -->
 
 ```
-- ⚙️  I’m currently learning & working on projects.
-- 🚀  Full-stack project, full-stack committment.
+- ⚙️  I’m currently expanding my toolkit & working on projects.
+- 🚀  Full-stack projects, full-stack commitment.
 ```
 
 <!-- - ⚡  Fun fact: I enjoy creating art, writing music, and keeping active. -->
